@@ -1,0 +1,22 @@
+LuminaLK & LuminaLK Toolbox
+Copyright (c) 2026-2027 Kozmiztar (玉米kgb). All rights reserved.
+
+PROPRIETARY LICENSE
+
+This software, including all firmware C/assembly sources, container tooling,
+and the Rust desktop companion application (LuminaLK Toolbox), is proprietary
+software owned by Kozmiztar. All rights are reserved.
+
+Unless expressly authorized in writing by the copyright holder, you may not
+copy, redistribute, reverse engineer, decompile, disassemble, or create
+derivative works from this software or its binary distributions.
+
+Third-Party Components & Acknowledgments (see THIRD_PARTY_NOTICES.md):
+- MediaTek Fake-Lock reference methodology: CoolApk @Awa昴 (used with author's permission).
+- Google Android Platform Tools (adb.exe, AdbWinApi.dll, AdbWinUsbApi.dll):
+  Copyright (c) The Android Open Source Project, licensed under Apache License 2.0.
+- Third-party Rust crates (eframe/egui, serde, serde_json, sha2, crc32fast,
+  flate2, png, rfd, zip, lzma-rs, bzip2-rs, etc.): licensed under their respective
+  MIT / Apache-2.0 / BSD / Zlib / Unicode-3.0 open-source licenses.
+- Embedded firmware bitmap typography rasterized from Noto Sans SC and Cascadia Mono:
+  licensed under the SIL Open Font License 1.1 (OFL-1.1).

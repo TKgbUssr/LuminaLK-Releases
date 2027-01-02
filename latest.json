@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "1.4.2",
+  "tag": "v1.4.2",
+  "date": "2027-01-02",
+  "size": 10781696,
+  "sha256": "7899de194b1980486e56f7fafe1cb35588da4a48056969d063aa183fc1a31997",
+  "url": "https://github.com/TKgbUssr/LuminaLK-Releases/releases/download/v1.4.2/LuminaLK-Toolbox.exe",
+  "sig_ed25519": "c5a51e8733f06bc4069a6c4fcdf76cd38297502a77ae784f4ffda692d39ce1820f5dec6450ea38031e5f206454f76ee1ffa3572f6d3faa87f24d9b2b825f680d",
+  "notes": "优化底层校验效率与镜像细节稳定性。",
+  "mirrors": [
+    "https://gh-proxy.org/",
+    "https://hk.gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://ghproxy.net/",
+    "https://v6.gh-proxy.com/",
+    "https://edgeone.gh-proxy.org/"
+  ]
+}
